@@ -19,8 +19,8 @@ The system allows administrators to manage employee records and accounts, while 
 | No. | Full Name | Student ID |
 |---|---|---|
 | 1 | [ABDIRAHMAN AHMED OMAR] | [C1230172] |
-| 2 | [Ibraahim mohamed ali] | [C1230880] |
-| 3 | [Ahmed mohamed yaasiin ] | [C1220725] |
+| 2 | [Ibraahim mohamed ali] | [C1220725] |
+| 3 | [Ahmed mohamed yaasiin ] | [C1230880] |
 
 
 ## 4. Main Features
