@@ -65,3 +65,8 @@ This project was developed as part of an academic assignment to demonstrate prac
 **Project:** Employee Management System  
 **Course:** PHP 
 **Class:** CA236
+
+
+
+NOTE;
+Claude ai helped us when developing this project
